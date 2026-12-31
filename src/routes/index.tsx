@@ -43,7 +43,7 @@ function Index() {
     <div className="min-h-screen bg-background text-foreground">
       <header className="brand-header py-6">
         <a href="/" className="brand-glow justify-self-start">
-          <img src={logoAsset} alt="MRE Massage Therapy logo" width={1200} height={1045} className="brand-raised-logo h-auto object-contain" />
+          <img src={logoAsset} alt="MRE Massage Therapy logo" width={1200} height={800} className="brand-raised-logo h-auto object-contain" />
         </a>
         <span className="brand-title brand-glow font-display font-semibold">Massage Therapy</span>
         <a href={BOOK} target="_blank" rel="noreferrer" className="brand-book btn-primary justify-self-end whitespace-nowrap">Book now</a>
