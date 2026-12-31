@@ -41,7 +41,7 @@ const groups = [
 function Index() {
   return (
     <div className="min-h-screen bg-background text-foreground">
-      <header className="brand-header mx-auto max-w-7xl px-6 py-6">
+      <header className="brand-header py-6">
         <a href="/" className="brand-glow justify-self-start">
           <img src={logoAsset} alt="MRE Massage Therapy logo" width={1200} height={1045} className="brand-raised-logo h-auto object-contain" />
         </a>
