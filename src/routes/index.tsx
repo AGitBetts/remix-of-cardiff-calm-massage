@@ -58,7 +58,7 @@ function Index() {
             <a href="#services" className="btn-ghost">View treatments</a>
           </div>
         </div>
-        <img src={hero} alt="" width={2000} height={1800}
+        <img src={hero} alt="" width={2000} height={2400}
           className="h-[480px] w-full rounded-[2rem] object-cover shadow-soft" />
       </section>
 
