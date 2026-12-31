@@ -17,7 +17,7 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-const BOOK = "https://www.fresha.com/a/mre-massage-therapy-cardiff-fitness-quarter-hemingway-road-wu99h8k2/all-offer?venue=true&entryPoint=book_now_link";
+const BOOK = "https://www.fresha.com/a/mre-massage-therapy-cardiff-fitness-quarter-hemingway-road-wu99h8k2";
 const groups = [
   {
     title: "Swedish & Hot Stone",
