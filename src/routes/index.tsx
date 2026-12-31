@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import logoAsset from "@/assets/mre-logo-golden.png";
 import millieAsset from "@/assets/millie-therapist.jpg";
-import hero from "@/assets/hero-sand.jpg";
+import hero from "@/assets/massage-room.jpeg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
