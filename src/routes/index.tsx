@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import logoAsset from "@/assets/mre-logo-golden.png";
-import millieAsset from "@/assets/millie-therapist.jpg";
+import millieAsset from "@/assets/massage-room.jpeg";
 import hero from "@/assets/hero-sand.jpg";
 
 export const Route = createFileRoute("/")({
@@ -46,7 +46,6 @@ function Index() {
           <img src={logoAsset} alt="MRE Massage Therapy logo" width={1200} height={800} className="brand-raised-logo h-auto object-contain" />
         </a>
         <span className="brand-title brand-glow font-display font-semibold">Massage Therapy</span>
-        <a href={BOOK} target="_blank" rel="noreferrer" className="brand-book btn-primary justify-self-end whitespace-nowrap">Book now</a>
       </header>
 
       <section className="mx-auto grid max-w-6xl items-center gap-12 px-6 pb-24 pt-8 md:grid-cols-2">
