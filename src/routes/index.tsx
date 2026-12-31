@@ -58,8 +58,8 @@ function Index() {
             <a href="#services" className="btn-ghost">View treatments</a>
           </div>
         </div>
-        <img src={hero} alt="" width={2000} height={1400}
-          className="h-[600px] w-full md:col-span-2 rounded-[2rem] object-cover shadow-soft" />
+        <img src={hero} alt="" width={2000} height={1800}
+          className="h-[480px] w-full rounded-[2rem] object-cover shadow-soft" />
       </section>
 
       <section className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-24 md:grid-cols-2">
