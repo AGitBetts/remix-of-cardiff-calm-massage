@@ -189,7 +189,7 @@
 }
 
 .brand-header {
-  --brand-size: clamp(180px, 23vw, 32rem);
+  --brand-size: clamp(180px, 23vw, 140px);
   display: grid;
   grid-template-columns: auto minmax(0, 1fr) auto;
   align-items: end;
