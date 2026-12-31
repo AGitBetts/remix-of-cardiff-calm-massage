@@ -43,7 +43,7 @@ function Index() {
     <div className="min-h-screen bg-background text-foreground">
       <header className="brand-header mx-auto max-w-7xl px-6 py-6">
         <a href="/" className="brand-glow justify-self-start">
-          <img src={logoAsset.url} alt="MRE Massage Therapy logo" width={1200} height={1045} className="brand-raised-logo h-auto object-contain" />
+          <img src={logoAsset} alt="MRE Massage Therapy logo" width={1200} height={1045} className="brand-raised-logo h-auto object-contain" />
         </a>
         <span className="brand-title brand-glow font-display font-semibold">Massage Therapy</span>
         <a href={BOOK} target="_blank" rel="noreferrer" className="brand-book btn-primary justify-self-end whitespace-nowrap">Book now</a>
@@ -63,7 +63,7 @@ function Index() {
       </section>
 
       <section className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-24 md:grid-cols-2">
-        <img src={millieAsset.url} alt="Millie, massage therapist at MRE Massage Therapy" width={1200} height={679} className="aspect-[4/5] w-full rounded-[2rem] object-cover shadow-soft" />
+        <img src={millieAsset} alt="Millie, massage therapist at MRE Massage Therapy" width={1200} height={679} className="aspect-[4/5] w-full rounded-[2rem] object-cover shadow-soft" />
         <div>
           <p className="mb-4 text-sm uppercase tracking-[0.3em] text-primary">Meet your therapist</p>
           <h2 className="font-display text-4xl md:text-5xl">Hello, I'm Millie</h2>
